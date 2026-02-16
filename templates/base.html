@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8"/>
+        <title>Prickly Pursuit</title>
+        <link rel="stylesheet" href="{{ url_for('static', filename='styles.css')}}" />
+        <script src="../static/ca2.js" type = "module"></script> 
+
+       
+
+    </head>
+    <body>
+        
+        <nav>
+            <h1> Prickly Pursuit </h1>
+            <a href="{{url_for('login')}}">Login</a>
+            <a href="{{url_for('register')}}">Register</a>
+            <a href="{{url_for('index')}}">Home</a>
+            
+        </nav>
+
+        
+        
+
+
+        {% block main_content %} {% endblock %}
+
+        </section>
+
+        <footer>
+            <small>Website by Chrysanthi Mouzakitis 2023</small>
+        </footer>
+
+    </body>
+</html>

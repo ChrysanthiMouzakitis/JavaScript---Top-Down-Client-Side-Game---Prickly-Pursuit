@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+
+
+
+{% block main_content%}
+<h1>Click to play music!</h1>
+
+
+        <canvas width="650" height="550" >
+
+        </canvas>
+
+        <h1 id="lives"> </h1>
+        <h1 id="score"></h1>
+        <a href="{{url_for('play_1')}}" id="play_again"></a>
+
+        
+        
+{% endblock %}
